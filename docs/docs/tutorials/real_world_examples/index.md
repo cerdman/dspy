@@ -19,6 +19,11 @@ Create conversational agents with persistent memory using DSPy ReAct and Mem0 in
 
 **Key Concepts:** Memory systems, conversational AI, agent persistence
 
+### 🧠 [Memory-Enabled ReAct Agents with Hindsight](../hindsight_react_agent/index.md)
+Create conversational agents that mimic human memory using DSPy ReAct and Hindsight. Learn to build agents that retain facts and experiences, recall them, and reflect to form new insights.
+
+**Key Concepts:** Biomimetic memory, agent reflection, long-term learning
+
 ### 💰 [Financial Analysis with Yahoo Finance](../yahoo_finance_react/index.md)
 Develop financial analysis agents that fetch real-time market data, analyze news sentiment, and provide investment insights using LangChain tool integration.
 
